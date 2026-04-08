@@ -1,0 +1,42 @@
+<mxfile>
+  <diagram id="1" name="软件界面布局图">
+    <mxGraphModel>
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- 主菜单栏 -->
+        <mxCell id="2" value="&lt;div style='text-align:center;font-weight:bold'&gt;主菜单栏&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;文件/测量/构造/导出/设置/帮助&lt;/div&gt;" style="shape:rectangle;fillColor:#f0f8ff;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:800;height:40" vertex="1" parent="1">
+          <mxGeometry x="50" y="20" width="800" height="40" as="geometry"/>
+        </mxCell>
+        <!-- 左侧工具栏 -->
+        <mxCell id="3" value="&lt;div style='text-align:center;font-weight:bold'&gt;测量元素工具栏&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;点/线/圆/弧/直径/轮廓提取&lt;/div&gt;" style="shape:rectangle;fillColor:#f5fafe;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:80;height:300" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="80" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="&lt;div style='text-align:center;font-weight:bold'&gt;构造工具栏&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;点/线/圆/距离/角度&lt;/div&gt;" style="shape:rectangle;fillColor:#f5fafe;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:80;height:200" vertex="1" parent="1">
+          <mxGeometry x="50" y="400" width="80" height="200" as="geometry"/>
+        </mxCell>
+        <!-- 中间绘图区 -->
+        <mxCell id="5" value="&lt;div style='text-align:center;font-weight:bold'&gt;绘图区&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;实时图像+测量标注&lt;/div&gt;" style="shape:rectangle;fillColor:#ffffff;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:520;height:520" vertex="1" parent="1">
+          <mxGeometry x="150" y="80" width="520" height="520" as="geometry"/>
+        </mxCell>
+        <!-- 右侧面板 -->
+        <mxCell id="6" value="&lt;div style='text-align:center;font-weight:bold'&gt;元素列表区&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;按顺序显示测量元素&lt;/div&gt;" style="shape:rectangle;fillColor:#f5fafe;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:160;height:250" vertex="1" parent="1">
+          <mxGeometry x="690" y="80" width="160" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="&lt;div style='text-align:center;font-weight:bold'&gt;元素属性区&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;测量值/名义值/公差&lt;/div&gt;" style="shape:rectangle;fillColor:#f5fafe;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:160;height:270" vertex="1" parent="1">
+          <mxGeometry x="690" y="350" width="160" height="270" as="geometry"/>
+        </mxCell>
+        <!-- 底部控制栏 -->
+        <mxCell id="8" value="&lt;div style='text-align:center;font-weight:bold'&gt;管控尺寸区&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;OK/NG判定结果&lt;/div&gt;" style="shape:rectangle;fillColor:#f0f8ff;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:800;height:40" vertex="1" parent="1">
+          <mxGeometry x="50" y="620" width="800" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="&lt;div style='text-align:center;font-weight:bold'&gt;灯源控制栏+运动控制栏&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;亮度调节/找零位/对焦&lt;/div&gt;" style="shape:rectangle;fillColor:#f0f8ff;strokeColor:#2196f3;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:800;height:30" vertex="1" parent="1">
+          <mxGeometry x="50" y="670" width="800" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="&lt;div style='text-align:center;font-weight:bold'&gt;状态栏&lt;/div&gt;&lt;div style='text-align:center;font-size:10px'&gt;当前程序/清屏/寻边参数/CT/FPS&lt;/div&gt;" style="shape:rectangle;fillColor:#e8f5e9;strokeColor:#4caf50;strokeWidth:2;rounded:10;align:center;verticalAlign:middle;width:800;height:25" vertex="1" parent="1">
+          <mxGeometry x="50" y="710" width="800" height="25" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
